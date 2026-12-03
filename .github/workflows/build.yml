@@ -10,7 +10,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack archive
-        run: unzip -o tacartillery-1.16.5-alpha0.1.zip
+        run: unzip -o tacartillery-1.16.5-final-stage5.zip
+
       - uses: actions/setup-java@v4
         with:
           java-version: '8'
